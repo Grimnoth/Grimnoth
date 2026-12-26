@@ -14,6 +14,9 @@ AI is part of how I work, not the point of the work. I use it to shorten the dis
 
 ### Selected products
 
+- **[OpenCities](https://opencities.dev) · Open source, building now**
+  A free 3D map of real cities and national parks that anyone can help build. I'm an active contributor with merge access. I added **Philadelphia, Camden, and Oakland**, and helped connect neighboring maps so you can walk or drive across a bridge from one city into the next. [See the code](https://github.com/william-wei-zhu/opencities).
+
 - **[Sworkit](https://sworkit.com) · Product at scale**
   Previously, I co-founded and led product for the global wellness platform used by **30M+ people across 130+ countries**. We made movement fit real life: no gym, no fixed schedule, and no intimidation.
 
